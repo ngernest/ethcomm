@@ -3,7 +3,7 @@ README.txt
 
 	This file is part of The FPGA Ethernet Communications Interface.
    This is a final project from Cornell ECE5760. See:
-   <http://people.ece.cornell.edu/land/courses/ece5760/FinalProjects/>
+   <https://people.ece.cornell.edu/land/courses/ece5760/FinalProjects/f2011/mis47_ayg6/mis47_ayg6/>
    
 	Copyright (c) 2011
    Authors:
